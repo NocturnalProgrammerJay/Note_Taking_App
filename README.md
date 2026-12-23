@@ -1,40 +1,29 @@
 # Note Taking App
 
-The purpose of this note taking app is to teach undergraduate students about full stack development, using various tools and technologies such as Postman, PHP, HTML, CSS, JavaScript, OOP, and MVC architecture.
+A small app that shows beginners how a website talks to its server.
 
-Basic setup & installation
-To get started with the Note Taking App, you need to perform the following steps:
+**[Try it, and watch the messages go back and forth](https://jamarandrade.netlify.app/notes)**
 
-1. Download and install XAMPP, which includes PHP, MySQL, and PhpMyAdmin.
-2. Delete the contents of the C:/xampp/htdocs folder.
-3. Open a terminal/command prompt inside the C:/xampp/htdocs folder.
-4. Clone the Note Taking App repository using Git inside the C:/xampp/htdocs folder:
-git clone https://github.com/yurixander/note-taking-app.git 
-5. The index.php file should be directly under the htdocs folder, which is located at C:/xampp/htdocs/index.php.
-6. Once you have completed the setup, you can open the XAMPP Control Panel application and start the Apache and MySQL services by clicking their "Start" buttons respectively.
+![Note Taking App with the FAU Owls logo](https://user-images.githubusercontent.com/96387037/211724370-2e83fb2d-4616-4e1b-9f97-f53f8ea15927.PNG)
 
-You should then be able to navigate to http://localhost/ in your machine, and the Note Taking App's frontend should come up. If you encounter any issues, you can ask for help on the Discord server.
+## What's inside
 
-To begin development, you can open the C:/xampp/htdocs folder in your preferred IDE/editor and inspect the files and source code to familiarize yourself with the project's structure. Any .php file is part of the backend, while the public folder contains the frontend files.
+| Part | Built with |
+|---|---|
+| The page | HTML, CSS and JavaScript, in `public` |
+| The server | PHP, in `api` and `models` |
+| The notes | A MySQL database |
 
-Background/requirements
-To work with the Note Taking App, you need to have knowledge and familiarity with the following:
+[NOTES.md](NOTES.md) follows one request from the page to the database and back.
 
-Backend
-- PHP: the programming language used for writing the web API.
-- Databases (MySQL): used to store user authentication information.
-- PHPMyAdmin: used to manage the database.
-- Web API: used to communicate with the frontend clients (people).
-- JSON: a specific notation used for web/HTTP request data transfer between the backend and frontend.
-- HTTP Requests (Headers, Body), responses, and response codes: the protocol used for data communication between the backend (server) and frontend (browser).
-- Postman: an easy UI used to quickly test that your backend endpoints work as expected.
+## Run it
 
-Frontend
-- HTML
-- Super basic CSS
-- JavaScript requests & DOM manipulation basics: you need to know how to send requests and receive responses, and add and remove elements from/into the DOM. Some functions that can be used for this would be ".appendChild()", ".remove()". Then, "fetch" would be used for HTTP requests.
+1. Install XAMPP, which includes PHP, MySQL and phpMyAdmin.
+2. Empty the `htdocs` folder inside your XAMPP folder. Move anything you want to keep first.
+3. Put this project's files straight into `htdocs`, so `index.php` is at the top.
+4. Copy `.env.example` to `.env` and fill in your database details.
+5. Start Apache and MySQL in the XAMPP Control Panel, then open http://localhost/.
 
-By learning and working with these tools and technologies, you will gain valuable experience and skills in full stack development, which will be useful for future projects and job opportunities.
+## About
 
-![img8](https://user-images.githubusercontent.com/96387037/211724370-2e83fb2d-4616-4e1b-9f97-f53f8ea15927.PNG)
-
+Yuri and I made this to teach student club members at Florida Atlantic University. You can find Yuri at [yuri-xyz](https://github.com/yuri-xyz).
